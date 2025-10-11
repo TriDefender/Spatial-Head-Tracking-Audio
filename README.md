@@ -119,6 +119,11 @@ Update `main.py` with your actual device IDs:
 blackhole_input_device = 0  
 headphones_output_device = 1
 ```
+For some users, your camera might not be indexed 0, to do this, change the device ID at row 23 from 0 to 1, tweak a few times untill you find your device.
+
+```python
+cap = cv2.VideoCapture(**0**)
+```
 
 ---
 
@@ -143,5 +148,5 @@ You can use, modify, share, or even build your own version on top of this.
 
 ## Author
 
-Built by Mehar Khanna  
+Built by Mehar Khanna, debugged by Tridefender
 Just someone who figured if Apple could do it with silicon and sensors, I could do it with Python and a webcam.
